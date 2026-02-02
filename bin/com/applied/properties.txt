@@ -1,0 +1,5 @@
+maxTea=5
+maxCoffee=5
+baseTemp=20
+heatPer5DegreeSecs=1
+coolingSeconds=1
